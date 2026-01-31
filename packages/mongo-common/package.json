@@ -1,0 +1,16 @@
+{
+    "name": "@clawdschool/mongo-common",
+    "version": "1.0.0",
+    "main": "dist/index.js",
+    "scripts": {
+        "build": "tsc"
+    },
+    "dependencies": {
+        "mongoose": "^7.0.0",
+        "tsyringe": "^4.8.0",
+        "reflect-metadata": "^0.1.13"
+    },
+    "devDependencies": {
+        "@types/node": "^20.0.0"
+    }
+}

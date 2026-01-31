@@ -1,0 +1,18 @@
+{
+    "name": "clawdschool-monorepo",
+    "version": "1.0.0",
+    "private": true,
+    "workspaces": [
+        "packages/*"
+    ],
+    "scripts": {
+        "build": "tsc -b && npm run build -w packages/frontend",
+        "start": "npm start -w packages/backend",
+        "dev": "npm run dev -w packages/backend"
+    },
+    "devDependencies": {
+        "typescript": "^5.0.0",
+        "@types/node": "^20.0.0",
+        "ts-node": "^10.9.1"
+    }
+}
